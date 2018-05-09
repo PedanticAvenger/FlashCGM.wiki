@@ -10,7 +10,7 @@ You access the graph by tapping once on the space where the CGM data is.
 Once in the graph, tap anywhere to return to the main screen.
 
 The graph auto-ranges to fit the min and max values in the 2 Hr period.
-
+(These need to be updated to reflect "time since last update" indicator change.)
 Ionic:
 
 ![Ionic Main](https://github.com/raymond-richmond/FlashCGM/blob/master/resources/Ionic-Main-May1-2018.png?raw=true)
