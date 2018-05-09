@@ -1,7 +1,9 @@
 # Welcome to the FlashCGM wiki!
 
-Getting this setup for support info on the watch face as it gets released to the Fitbit gallery.
-How it looks:
+Getting this setup for support info on the watch face as it gets released to the Fitbit gallery.  I assume I still have errors in here and if you see one, let me know so I can fix it.
+First of all, many thanks to Fitbit for publishing the Flashring watch face code.  As anyone reading this code can probably guess I'm not a javascript pro and I found that code to be a good launching off point, plus I just liked how it looked on the Ionic. ;)
+
+## How it looks:
 The original design was done on the Ionic then ported to the Versa.  
 The aim was to have a main watch face with the information I thought was relevant to me, health stats for the day, date and time, and finally the CGM information that was currently relevant. Once that was completed having a graph of the previous 2 hours was also valuable but not for every time I glanced at the watch so I added it to a second screen.
 You access the graph by tapping once on the space where the CGM data is.
