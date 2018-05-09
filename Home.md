@@ -1,4 +1,4 @@
-Welcome to the FlashCGM wiki!
+# Welcome to the FlashCGM wiki!
 
 Getting this setup for support info on the watch face as it gets released to the Fitbit gallery.
 How it looks:
@@ -21,7 +21,7 @@ Versa:
 
 ***
 
-Setting Up
+## Setting Up
 
 The only "settings" relate to either Theme or to telling the watch face where your data is located.
 Settings are inherited from the data source to reduce duplication of things like 
