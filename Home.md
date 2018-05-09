@@ -5,7 +5,7 @@ First of all, many thanks to Fitbit for publishing the Flashring watch face code
 
 ## How it looks:
 The original design was done on the Ionic then ported to the Versa.  
-The aim was to have a main watch face with the information I thought was relevant to me, health stats for the day, date and time, and finally the CGM information that was currently relevant. Once that was completed having a graph of the previous 2 hours was also valuable but not for every time I glanced at the watch so I added it to a second screen.
+The aim was to have a main watch face with the information I thought was relevant to me, health stats for the day (Steps, Stairs, Calories, HR), date and time, and finally the CGM information that was currently relevant. Once that was completed having a graph of the previous 2 hours was also valuable but not for every time I glanced at the watch so I added it to a second screen.
 You access the graph by tapping once on the space where the CGM data is.
 Once in the graph, tap anywhere to return to the main screen.
 
