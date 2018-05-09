@@ -40,5 +40,4 @@ If you are using Spike (iOS) your settings will need to come from nightscout as 
 
 ***
 ## Things to note:
-1. Update to the watch face CGM data does NOT happen when the screen is off.  Once the screen turns on the watch queries the phone for updated information.  This can take 5 to 10 seconds, usually updates while you are watching but you may want to turn the face on again to ensure it is updated.  Considered making it update all the time but it really eats through the battery on the watch.  Will solicit user feedback about if this should be changed or not in the future.
-2. If your CGM misses a poll, the last good reading is displayed as grey on the main face with time since update shown.  This will reset once fresh data is available.
+1. If your CGM misses a poll, the last good reading is displayed as grey on the main face with time since update shown.  This will reset once fresh data is available.
