@@ -26,6 +26,12 @@ Versa:
 Alert Screen:
 
 ![Alert Screen](https://github.com/PedanticAvenger/FlashCGM/blob/master/WebContent/FlashCGM-Alert.png?raw=true)
+
+Settings Page:
+
+You can adjust general watch face color theme as well as specifically pick the colors used to display the CGM text on the main face.  The graph colors are not currently configurable.
+
+![Settings Screen](https://github.com/PedanticAvenger/FlashCGM/blob/master/WebContent/Settings.png?raw=true)
 ***
 
 ## Setting Up
