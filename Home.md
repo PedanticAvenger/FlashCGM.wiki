@@ -15,14 +15,16 @@ The graph auto-ranges to fit the min and max values in the 2 Hr period.
 
 Ionic:
 
-![Ionic Main](https://github.com/raymond-richmond/FlashCGM/blob/master/resources/Ionic-Main-May1-2018.png?raw=true)
-![Ionic Graph Screen](https://github.com/raymond-richmond/FlashCGM/blob/master/resources/Ionic-Graph-May1-2018.png?raw=true)
+![Ionic Main](https://github.com/PedanticAvenger/FlashCGM/blob/master/WebContent/FlashCGM-Ionic-Main.png?raw=true)
+![Ionic Graph Screen](https://github.com/PedanticAvenger/FlashCGM/blob/master/WebContent/FlashCGM-Ionic-Graph.png?raw=true)
 
 Versa:
 
-![Versa Main](https://github.com/raymond-richmond/FlashCGM/blob/master/resources/Versa-Main-May1-2018.png?raw=true)
-![Versa Graph](https://github.com/raymond-richmond/FlashCGM/blob/master/resources/Versa-Graph-May1-2018.png?raw=true)
+![Versa Main](https://github.com/PedanticAvenger/FlashCGM/blob/master/WebContent/FlashCGM-Versa-Main.png?raw=true)
+![Versa Graph](https://github.com/PedanticAvenger/FlashCGM/blob/master/WebContent/FlashCGM-Versa-Ionic.png?raw=true)
 
+Alert Screen:
+![Alert Screen](https://github.com/PedanticAvenger/FlashCGM/blob/master/WebContent/FlashCGM-Alert.png?raw=true)
 ***
 
 ## Setting Up
