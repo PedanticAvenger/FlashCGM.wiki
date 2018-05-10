@@ -41,3 +41,4 @@ If you are using Spike (iOS) your settings will need to come from nightscout as 
 ***
 ## Things to note:
 1. If your CGM misses a poll, the last good reading is displayed as grey on the main face with time since update shown.  This will reset once fresh data is available.
+2. Alerts for high/low targets passed sometimes requires hitting the appropriate snooze button more than once.  A few watch faces use this alert code and have the same issue and we are investigating why this behavior is happening.
