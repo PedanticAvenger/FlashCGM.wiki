@@ -16,3 +16,8 @@ Things different from current public release.
 2. Alert mute buttons are now either 4 hours or 30 min.  The current options were too noisy for several people dealing with a persistent high as an example. 4 hours should be sane.
 3. Messaging code between watch and companion has been re-worked.  Poll for settings info and data are separated and watch will keep asking for settings until it gets them before it will ask for data.  Some users who use mmol/L as their units would have display in mg/dL if the poll didn't work.  Messaging reliability also seems better now especially with the new Ionic/Versa firmware.
 4. Colors tweaked a bit.  The green was VERY hard to view in bright environments (the dots mostly) so moved to fitbit named colors which are brighter.
+
+***
+
+Everything above this line is being rolled into the public branch release ASAP due to.....
+5. Messed up on the units check for mg/dl users.  I made an assumption about the label the various API endpoints would use and I was wrong.
