@@ -10,3 +10,8 @@ Now that FlashCGM is published I'm starting an unpublished branch for continued 
 The GAM link for it is [https://gam.fitbit.com/gallery/clock/e56ff2d7-5836-429c-a10c-10b1bb42dc54](https://gam.fitbit.com/gallery/clock/e56ff2d7-5836-429c-a10c-10b1bb42dc54).
 
 If you want to contribute feedback on it the usual link or in the Fitbit Discord server is the place.
+
+Things different from current public release.
+1. Main screen BG readings are now color coded to match the reading, matching the graph.  This has allowed removal of the BG color theme settings simplifying things.
+2. Alert mute buttons are now either 4 hours or 30 min.  The current options were too noisy for several people dealing with a persistent high as an example. 4 hours should be sane.
+3. Messaging code between watch and companion has been re-worked.  Poll for settings info and data are separated and watch will keep asking for settings until it gets them before it will ask for data.  Some users who use mmol/L as their units would have display in mg/dL if the poll didn't work.  Messaging reliability also seems better now especially with the new Ionic/Versa firmware.
