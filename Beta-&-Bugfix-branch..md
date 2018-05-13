@@ -20,4 +20,5 @@ Things different from current public release.
 ***
 
 Everything above this line is being rolled into the public branch release ASAP due to.....
+
 5. Messed up on the units check for mg/dl users.  I made an assumption about the label the various API endpoints would use and I was wrong.
