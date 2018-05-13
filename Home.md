@@ -41,11 +41,11 @@ Settings are inherited from the data source to reduce duplication of things like
 * Setting your appropriate units
 * Setting your target high and low values
 
-If your data is available by an xDrip+ instance (Android only) on the local phone then leave the URL fields blank, it should automatically look at the correct place for data.  **Note: Currently might require a current Nightly Build to have the proper status endpoint on the internal xDrip+ webserver.  Without it the target BG values will NOT match, but everything else will still work.  Request with xDrip+ dev filed waiting for integration.
+**If you are using xDrip+** instance (Android only) on the local phone then leave the URL fields blank, it should automatically look at the correct place for data.  **Note: Currently might require a current Nightly Build to have the proper status endpoint on the internal xDrip+ webserver.  Without it the target BG values will NOT match, but everything else will still work.  Request with xDrip+ dev filed waiting for integration.
 
-If you are using Nightscout (Honestly the expected majority of users.) your Settings URL should be https://{yournightscoutFQDN}/api/v1/status.json and your Data URL should be https://{yournightscoutFQDN}/api/v1/entries/sgv.json?count=24
+**If you are using Nightscout** (Honestly the expected majority of users.) your Settings URL should be https://{yournightscoutFQDN}/api/v1/status.json and your Data URL should be https://{yournightscoutFQDN}/api/v1/entries/sgv.json?count=24
 
-If you are using Spike (iOS) your settings will need to come from nightscout as the status.json endpoint does not appear to be implemented in Spike at this time, URL will likely be https://{yournightscoutFQDN}/api/v1/status.json and your data URL should be http://127.0.0.1:1979/sgv.json?count=24  I have not had a chance to reach out to the Spike dev to see about getting the status endpoint integrated.
+**If you are using Spike (iOS)** your settings will need to come from the status.json endpoint implemented in Spike at http://127.0.0.1:1979/api/v1/status.json.  At this time, not all the data points are there yet so the URL will likely have to be nightscout if you are using it until the API is updated in Spike, that nightscout endpoing should be https://{yournightscoutFQDN}/api/v1/status.json and your data URL should be http://127.0.0.1:1979/sgv.json?count=24  Migues (the Spike dev) has acknowledged that he will look into incorporating all the relevant info into the endpoint.
 
 ***
 ## Things to note:
