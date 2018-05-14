@@ -23,7 +23,7 @@ Versa:
 ![Versa Main](https://github.com/PedanticAvenger/FlashCGM/blob/master/WebContent/FlashCGM-Versa-Main.png?raw=true)
 ![Versa Graph](https://github.com/PedanticAvenger/FlashCGM/blob/master/WebContent/FlashCGM-Versa-Graph.png?raw=true)
 
-Alert Screen:
+Alert Screen (Need a new screen capture of alert.  Snooze options are now 4 hours and 30 minutes.):
 
 ![Alert Screen](https://github.com/PedanticAvenger/FlashCGM/blob/master/WebContent/FlashCGM-Alert.png?raw=true)
 
