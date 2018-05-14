@@ -11,8 +11,6 @@ Once in the graph, tap anywhere to return to the main screen.
 
 The graph auto-ranges to fit the min and max values in the 2 Hr period.
 
-(These need to be updated to reflect "time since last update" indicator change.)
-
 Ionic:
 
 ![Ionic Main](https://github.com/PedanticAvenger/FlashCGM/blob/master/WebContent/FlashCGM-Ionic-Main.png?raw=true)
