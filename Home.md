@@ -50,4 +50,4 @@ Settings are inherited from the data source to reduce duplication of things like
 ***
 ## Things to note:
 1. If your CGM misses a poll, the last good reading is displayed as grey on the main face with time since update shown.  This will reset once fresh data is available.
-2. Alerts for high/low targets being passed sometimes requires hitting the appropriate snooze button more than once.  A few watch faces use this alert code and have the same issue and we are investigating why this behavior is happening.
+2. BG Display theme option has been removed after requests from many users to have the color match the dot colors on the graph for a more "glance ready" indicator. Simplified the settings page.  Trend arrow color is independant and varies based on rate of change.
