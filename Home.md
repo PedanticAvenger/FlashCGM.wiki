@@ -49,4 +49,4 @@ Settings are inherited from the data source to reduce duplication of things like
 ## Things to note:
 1. If your CGM misses a poll, the last good reading is displayed as grey on the main face with time since update shown.  This will reset once fresh data is available.
 2. BG Display theme option has been removed after requests from many users to have the color match the dot colors on the graph for a more "glance ready" indicator. Simplified the settings page.  Trend arrow color is independant and varies based on rate of change.
-3. API keys for nightscout/xDrip+/etc. are not yet incorporated into this build.  This will require open polling access to status.json and sgv.json.  This is on my list to add however.
+3. API keys for nightscout are not yet incorporated into this build.  xDrip local polling of data via 127.0.0.1 address does NOT require API key. This is on my list to add but in the meantime open API access to status.json and sgv.json are required.
