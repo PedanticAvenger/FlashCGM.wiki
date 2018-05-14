@@ -21,7 +21,7 @@ Versa:
 ![Versa Main](https://github.com/PedanticAvenger/FlashCGM/blob/master/WebContent/FlashCGM-Versa-Main.png?raw=true)
 ![Versa Graph](https://github.com/PedanticAvenger/FlashCGM/blob/master/WebContent/FlashCGM-Versa-Graph.png?raw=true)
 
-Alert Screen (Need a new screen capture of alert.  Snooze options are now 4 hours and 30 minutes.):
+Alert Screen (_Need a new screen capture of alert.  Snooze options are now 4 hours and 30 minutes._):
 
 ![Alert Screen](https://github.com/PedanticAvenger/FlashCGM/blob/master/WebContent/FlashCGM-Alert.png?raw=true)
 
@@ -39,7 +39,7 @@ Settings are inherited from the data source to reduce duplication of things like
 * Setting your appropriate units
 * Setting your target high and low values
 
-**If you are using xDrip+** instance (Android only) on the local phone then leave the URL fields blank, it should automatically look at the correct place for data.  **Note: Currently might require a current Nightly Build to have the proper status endpoint on the internal xDrip+ webserver.  Without it the target BG values will NOT match, but everything else will still work.  Request with xDrip+ dev filed waiting for integration.
+**If you are using xDrip+** instance (Android only) on the local phone then leave the URL fields blank, it should automatically look at the correct place for data. Remember to enable the internal webserver  _**Note: Currently might require a recent Nightly Build to have the proper status endpoint on the internal xDrip+ webserver.  Without it the target BG values will NOT match what you have set in xDrip+, but everything else will still work.  Request with xDrip+ dev filed waiting for integration._
 
 **If you are using Nightscout** (Honestly the expected majority of users.) your Settings URL should be https://{yournightscoutFQDN}/api/v1/status.json and your Data URL should be https://{yournightscoutFQDN}/api/v1/entries/sgv.json?count=24
 
@@ -49,3 +49,4 @@ Settings are inherited from the data source to reduce duplication of things like
 ## Things to note:
 1. If your CGM misses a poll, the last good reading is displayed as grey on the main face with time since update shown.  This will reset once fresh data is available.
 2. BG Display theme option has been removed after requests from many users to have the color match the dot colors on the graph for a more "glance ready" indicator. Simplified the settings page.  Trend arrow color is independant and varies based on rate of change.
+3. API keys for nightscout/xDrip+/etc. are not yet incorporated into this build.  This will require open polling access to status.json and sgv.json.  This is on my list to add however.
