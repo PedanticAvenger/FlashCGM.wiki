@@ -45,7 +45,7 @@ Settings are inherited from the data source to reduce duplication of things like
 
 **If you are using Nightscout** (Honestly the expected majority of users.) your Settings URL should be https://{yournightscoutFQDN}/api/v1/status.json and your Data URL should be https://{yournightscoutFQDN}/api/v1/entries/sgv.json?count=24
 
-**If you are using Spike (iOS)** your settings will need to come from the status.json endpoint implemented in Spike at http://127.0.0.1:1979/api/v1/status.json.  Your data URL should be http://127.0.0.1:1979/sgv.json?count=24  
+**If you are using Spike (iOS)** your settings will need to come from the status.json endpoint implemented in Spike at http://127.0.0.1:1979/api/v1/status.json.  Your data URL should be http://127.0.0.1:1979/api/v1/sgv.json?count=24  
 
 ***
 ## Things to note:
