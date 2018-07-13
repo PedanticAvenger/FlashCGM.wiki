@@ -39,7 +39,7 @@ Settings are inherited from the data source to reduce duplication of things like
 * Setting your appropriate units
 * Setting your target high and low values
 
-**If you are using xDrip+** instance (Android only) on the local phone then leave the URL fields blank, it should automatically look at the correct place for data. Remember to enable the internal webserver  _**Note: Currently might require a recent Nightly Build to have the proper status endpoint on the internal xDrip+ webserver.  Without it the target BG values will NOT match what you have set in xDrip+, but everything else will still work.  Request with xDrip+ dev filed waiting for integration._
+**If you are using xDrip+** instance (Android only) on the local phone then you can leave the URL fields blank, it should automatically look at the correct place for data as I developed this as an xDrip user and made that the defaults. **Remember to enable the internal webserver  _**Note: Currently might require a recent Nightly Build to have the proper status endpoint on the internal xDrip+ webserver.**  Currently the target BG values will NOT match what you have set in xDrip+, but everything else will still work.  Request with xDrip+ dev filed waiting for integration.  To get around this personally, I point the settings URL to my nightscout site (as below) and the data to xdrip._
 
 **If you are using Nightscout** (Honestly the expected majority of users.) your Settings URL should be https://{yournightscoutFQDN}/api/v1/status.json and your Data URL should be https://{yournightscoutFQDN}/api/v1/entries/sgv.json?count=24
 
