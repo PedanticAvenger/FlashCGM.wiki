@@ -1,7 +1,7 @@
 # Welcome to the FlashCGM wiki!
 
 ## Update
-There have been a few feature updates that frankly have been slow to come.  I've been moving my code to Typescript strict mode compliance and this exercise has highlighted the ... well... piss poor coding standards I had when I first banged this together.  Coupled to this is that my Ionic up and died on my so I'm further slowed down waiting for a replacement to arrive.  All the negative aside, there has been good progress on code cleaning and I'm about 90% complete this work.  It very nearly compiles now!  Hope progress will improve once this is behind me.
+There have been a few feature updates that frankly have been slow to come.  I've been moving my code to Typescript strict mode compliance and this exercise has highlighted the ... well... piss poor coding standards I had when I first banged this together.  Coupled to this is that my Ionic up and died on me so I'm further slowed down waiting for a replacement to arrive so I can test code on something more useful than the simulator.  All the negative aside, there has been good progress on code cleaning and I'm about 90% complete this work.  It very nearly compiles now!  Hope progress will improve once this is behind me.
 
 
 Getting this setup for support info on the watch face as it gets released to the Fitbit gallery.  I assume I still have errors in here and if you see one, let me know so I can fix it.
