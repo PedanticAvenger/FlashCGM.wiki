@@ -25,7 +25,7 @@ Versa:
 ![Versa Graph](https://github.com/PedanticAvenger/FlashCGM/blob/master/WebContent/FlashCGM-Versa-Graph.png?raw=true)
 ![Versa Alert](https://github.com/PedanticAvenger/FlashCGM/blob/master/WebContent/FlashCGM-Versa-Alert.png?raw=true)
 
-Versa:
+Versa-Lite:
 
 ![Versa-Lite Main](https://github.com/PedanticAvenger/FlashCGM/blob/master/WebContent/FlashCGM-VLite-Main.png?raw=true)
 ![Versa-Lite Graph](https://github.com/PedanticAvenger/FlashCGM/blob/master/WebContent/FlashCGM-VLite-Graph.png?raw=true)
