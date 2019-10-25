@@ -1,7 +1,7 @@
 # Welcome to the FlashCGM wiki!
 
 ## Update
-There have been a few feature updates that frankly have been slow to come.  Finally however I have what I feel is a good v1.0 release.  Changes from 0.9 include Versa-Lite support, settings cleanup and modification (high/low levels and units are locally stored now, reduces a lot of function calls and should reduce battery use if only slightly.).  Battery level graphic was also added  A bunch of code-cleanup and breaking it up into blocks has improved the maintainability of the code and should make it easier to add future features.
+There have been a few feature updates that frankly have been slow to come.  Finally however I have what I feel is a good v1.0 release.  Changes from 0.9 include Versa-Lite support, settings cleanup and modification (high/low levels and units are locally stored now, reduces a lot of function calls and should reduce battery use if only slightly.).  Battery level graphic was also added above the time.  A bunch of code-cleanup and breaking it up into blocks has improved the maintainability of the code and should make it easier to add future features.
 
 Getting this setup for support info on the watch face as it gets released to the Fitbit gallery.  I assume I still have errors in here and if you see one, let me know so I can fix it.
 
