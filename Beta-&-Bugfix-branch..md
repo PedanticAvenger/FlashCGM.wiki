@@ -2,7 +2,7 @@
 
 ***
 
-**This GAM URL is NOW behind master branch and will remain so until new features are officially begun to be worked on.**
+**This GAM URL is NOW active development and may break at any time.**
 
 ***
 
