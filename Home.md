@@ -17,21 +17,22 @@ The graph auto-ranges to fit the min and max values in the 4 Hr period.
 
 Ionic:
 
-![Ionic Main](https://github.com/PedanticAvenger/FlashCGM/blob/master/WebContent/FlashCGM-Ionic-Main.png?raw=true)
-![Ionic Graph Screen](https://github.com/PedanticAvenger/FlashCGM/blob/master/WebContent/FlashCGM-Ionic-Graph.png?raw=true)
-![Ionic Alert Screen](https://github.com/PedanticAvenger/FlashCGM/blob/master/WebContent/FlashCGM-Ionic-Alert.png?raw=true)
+
+![Ionic Main](https://raw.githubusercontent.com/PedanticAvenger/FlashCGM/main/WebContent/FlashCGM-Ionic-Main.png)
+![Ionic Graph Screen](https://raw.githubusercontent.com/PedanticAvenger/FlashCGM/main/WebContent/FlashCGM-Ionic-Graph.png)
+![Ionic Alert Screen](https://raw.githubusercontent.com/PedanticAvenger/FlashCGM/main/WebContent/FlashCGM-Ionic-Alert.png)
 
 Versa/Versa2:
 
-![Versa Main](https://github.com/PedanticAvenger/FlashCGM/blob/master/WebContent/FlashCGM-Versa-Main.png?raw=true)
-![Versa Graph](https://github.com/PedanticAvenger/FlashCGM/blob/master/WebContent/FlashCGM-Versa-Graph.png?raw=true)
-![Versa Alert](https://github.com/PedanticAvenger/FlashCGM/blob/master/WebContent/FlashCGM-Versa-Alert.png?raw=true)
+![Versa Main](https://raw.githubusercontent.com/PedanticAvenger/FlashCGM/main/WebContent/FlashCGM-Versa-Main.png)
+![Versa Graph](https://raw.githubusercontent.com/PedanticAvenger/FlashCGM/main/WebContent/FlashCGM-Versa-Graph.png)
+![Versa Alert](https://raw.githubusercontent.com/PedanticAvenger/FlashCGM/main/WebContent/FlashCGM-Versa-Alert.png)
 
 Versa-Lite:
 
-![Versa-Lite Main](https://github.com/PedanticAvenger/FlashCGM/blob/master/WebContent/FlashCGM-VLite-Main.png?raw=true)
-![Versa-Lite Graph](https://github.com/PedanticAvenger/FlashCGM/blob/master/WebContent/FlashCGM-VLite-Graph.png?raw=true)
-![Versa-Lite Alert](https://github.com/PedanticAvenger/FlashCGM/blob/master/WebContent/FlashCGM-VLite-Alert.png?raw=true)
+![Versa-Lite Main](https://raw.githubusercontent.com/PedanticAvenger/FlashCGM/main/WebContent/FlashCGM-VLite-Main.png)
+![Versa-Lite Graph](https://raw.githubusercontent.com/PedanticAvenger/FlashCGM/main/WebContent/FlashCGM-VLite-Graph.png)
+![Versa-Lite Alert](https://raw.githubusercontent.com/PedanticAvenger/FlashCGM/main/WebContent/FlashCGM-VLite-Alert.png)
 
 Versa 3 and Sense caps to come:
 
@@ -39,8 +40,8 @@ Settings Page:
 
 You can adjust general watch face color theme as well as specifically pick the colors used to display the CGM text on the main face.  The graph colors are not currently configurable.
 
-![Settings Screen1](https://github.com/PedanticAvenger/FlashCGM/blob/master/WebContent/Settings1.png?raw=true)
-![Settings Screen2](https://github.com/PedanticAvenger/FlashCGM/blob/master/WebContent/Settings2.png?raw=true)
+![Settings Screen1](https://raw.githubusercontent.com/PedanticAvenger/FlashCGM/main/WebContent/Settings1.png)
+![Settings Screen2](https://raw.githubusercontent.com/PedanticAvenger/FlashCGM/main/WebContent/Settings2.png)
 ***
 
 ## Setting Up
