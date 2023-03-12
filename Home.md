@@ -18,11 +18,7 @@ The graph auto-ranges to fit the min and max values in the 4 Hr period.
 
 General Screen layout (OS version changes some of the general look and feel but the overall layout remains the same:
 
-![Ionic Main](https://raw.githubusercontent.com/PedanticAvenger/FlashCGM/main/WebContent/FlashCGM-Ionic-Main.png)
-![Ionic Graph Screen](https://raw.githubusercontent.com/PedanticAvenger/FlashCGM/main/WebContent/FlashCGM-Ionic-Graph.png)
-![Ionic Alert Screen](https://raw.githubusercontent.com/PedanticAvenger/FlashCGM/main/WebContent/FlashCGM-Ionic-Alert.png)
-
-Versa/Versa2:
+Versa family:
 
 ![Versa Main](https://raw.githubusercontent.com/PedanticAvenger/FlashCGM/main/WebContent/FlashCGM-Versa-Main.png)
 ![Versa Graph](https://raw.githubusercontent.com/PedanticAvenger/FlashCGM/main/WebContent/FlashCGM-Versa-Graph.png)
@@ -38,7 +34,7 @@ Versa-Lite:
 
 Settings Page:
 
-You can adjust general watch face color theme as well as specifically pick the colors used to display the CGM text on the main face.  The graph colors are not currently configurable.
+You can adjust general watch face color theme as well as specifically pick the colors used to display the CGM text on the main face.  The graph colors are not configurable. I could add/change the color options available if there was a desire for it.
 
 ![Settings Screen1](https://raw.githubusercontent.com/PedanticAvenger/FlashCGM/main/WebContent/Settings1.png)
 ![Settings Screen2](https://raw.githubusercontent.com/PedanticAvenger/FlashCGM/main/WebContent/Settings2.png)
@@ -48,7 +44,7 @@ You can adjust general watch face color theme as well as specifically pick the c
 
 The only "settings" relate to Theme, telling the watch face where your data is located, and your preferred BG Units/High/Low level and alert preference.  Also now included is the amount of time (in minutes) alerts will be snoozed for on the left and right buttons.  This was originally configured for me (who being left handed thinks that way and it was backwards to some folks) so now if you want different values you can configure it.  I built this to wake me up in the middle of the night if I go Hypo primarily so I strongly suggest at least one button in the 15 minute to 30 minute range, the other can be longer usually for going Hyper where that often takes more time to come back in-line.  Please don't set them to 120 and 240 minutes, that just isn't safe.
 
-The first data source selection is whether you are talking to nightscout or not.  If you are using XDrip or Spike make sure this toggle is disabled then select your app from the next line.  If you are using nightscout enable this toggle and then enter your site URL and Token in the following fields.
+The first data source selection is whether you are talking to nightscout or not.  If you are using XDrip or Spike make sure this toggle is disabled then select your app from the next line.  If you are using nightscout enable this toggle and then enter your site URL and Access Token in the appropriate fields.
 _**Remember to enable the internal webserver in your xdrip+ configuration!** _
 
 **If you are using Nightscout** (Honestly the expected majority of users.) your Data URL should be https://(your.nightscout.site)
