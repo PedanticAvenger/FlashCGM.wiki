@@ -1,11 +1,12 @@
 # Welcome to the FlashCGM wiki!
 
-## Update
+## Current
 Tweaks in the 2.x tree include support for OS5 (Sense and Versa 3 watches) and customizable snooze buttons for alerts which are now each independently configurable.  This change brings some changes to the control panel which MUST be dealt with before the watchface will work so please take that into account and look at the screen cap examples below if you need help. 
 
-Next release:
-Investigating (not yet promising mind you) always on screen options to have at minimum BG value displayed, will be researching and playing.
-Also will be looking into the health indicators at the bottom and seeing if they can be re-organized and selected so if you only want two you can have only two.  I need to point out that it won't be fast as I have low free time and I'm just hacking around on a language that is NOT my strength but it has been suggested a few times so I will look into it.
+Update!:
+So apparently my personal nightscout site was not operating properly which led to some incorrect assumptions on my coding.  After migrating to a new provider and resetting my site I had a consistent environment with everyone else and could finally see the problems everyone else was seeing. ;)
+Anyway, this led to changing the back-end code for the face to support Nightscout Tokens for access.  Tokens are now mandatory if you want to use nightscout so go setup a read-only token for your fitbit on your site.
+The settings page has changed a little to support this, if you have nightscout all the other options are no longer available and you only need to enter your site fully qualified domain name (i.e. https://yournightscout.provider.com).  If you are using something like XDrip+ or Spike you only need to select the option and it will be properly configured (assuming you have the web server enabled on xdrip+ or Spike).  If people have other apps which present a consistent sgv.json api I can look at integrating those as well.
 
 ## How it looks:
 The original design was done on the Ionic then ported to the Versa.  
