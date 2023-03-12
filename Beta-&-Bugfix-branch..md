@@ -11,8 +11,7 @@ The GAM link for it is [https://gam.fitbit.com/gallery/clock/e56ff2d7-5836-429c-
 
 If you want to contribute feedback on it the usual link or in the Fitbit Discord server is the place.
 
-Things different from current public release.
+Things different from current public release:
 
-It's older.....
-
+Updated Nightscout Access Token Support and Settings changes to support.
 ***
