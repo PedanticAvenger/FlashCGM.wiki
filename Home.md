@@ -9,15 +9,14 @@ Anyway, this led to changing the back-end code for the face to support Nightscou
 The settings page has changed a little to support this, if you have nightscout all the other options are no longer available and you only need to enter your site fully qualified domain name (i.e. https://yournightscout.provider.com).  If you are using something like XDrip+ or Spike you only need to select the option and it will be properly configured (assuming you have the web server enabled on xdrip+ or Spike).  If people have other apps which present a consistent sgv.json api I can look at integrating those as well.
 
 ## How it looks:
-The original design was done on the Ionic then ported to the Versa.  
-The aim is to have a main watch face with the information I felt was relevant, health stats for the day (Steps, Stairs, Calories, HR), date and time, and finally the CGM information that was current.  The Versa-lite drops stairs on the stats as that model doesn't have a barometer which is used to calculate stairs. Having a graph of the previous 2 hours was also valuable but not for every time I glanced at the watch so I added it to a second screen, I have since updated the graph to show 4 hours of history, the screen supports it, it is still readable, so why not. :)
+The original design was done on the Ionic then ported to the Versa and continues with new features/changes following the "current" OS/firmware.  
+The aim was to have a main watch face with the information I felt was relevant, health stats for the day (Steps, Stairs, Calories, HR), date and time, and finally the CGM information that was current.  The Versa-lite dropped stairs on the stats as that model doesn't have a barometer which is used to calculate stairs, there have been few downloads of the -lite version so that may be dropped soon. Having a graph of the previous 2 hours was also valuable but not for every time I glanced at the watch so I added it to a second screen, I have since updated the graph to show 4 hours of history, the screen supports it, it is still readable, so why not. :)
 You access the graph by tapping once on the space where the CGM data is.
 Once in the graph, tap anywhere to return to the main screen.
 
 The graph auto-ranges to fit the min and max values in the 4 Hr period.
 
-Ionic:
-
+General Screen layout (OS version changes some of the general look and feel but the overall layout remains the same:
 
 ![Ionic Main](https://raw.githubusercontent.com/PedanticAvenger/FlashCGM/main/WebContent/FlashCGM-Ionic-Main.png)
 ![Ionic Graph Screen](https://raw.githubusercontent.com/PedanticAvenger/FlashCGM/main/WebContent/FlashCGM-Ionic-Graph.png)
@@ -35,7 +34,7 @@ Versa-Lite:
 ![Versa-Lite Graph](https://raw.githubusercontent.com/PedanticAvenger/FlashCGM/main/WebContent/FlashCGM-VLite-Graph.png)
 ![Versa-Lite Alert](https://raw.githubusercontent.com/PedanticAvenger/FlashCGM/main/WebContent/FlashCGM-VLite-Alert.png)
 
-Versa 3 and Sense caps to come:
+
 
 Settings Page:
 
