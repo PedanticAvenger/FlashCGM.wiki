@@ -49,14 +49,13 @@ You can adjust general watch face color theme as well as specifically pick the c
 
 The only "settings" relate to Theme, telling the watch face where your data is located, and your preferred BG Units/High/Low level and alert preference.  Also now included is the amount of time (in minutes) alerts will be snoozed for on the left and right buttons.  This was originally configured for me (who being left handed thinks that way and it was backwards to some folks) so now if you want different values you can configure it.  I built this to wake me up in the middle of the night if I go Hypo primarily so I strongly suggest at least one button in the 15 minute to 30 minute range, the other can be longer usually for going Hyper where that often takes more time to come back in-line.  Please don't set them to 120 and 240 minutes, that just isn't safe.
 
-**If you are using xDrip+** instance (Android only) on the local phone then you can leave the URL fields blank, it should automatically look at the correct place for data as I developed this as an xDrip user and made that the defaults. _**Remember to enable the internal webserver in your xdrip+ configuration!  Note: Currently might require a recent Nightly Build to have the proper status endpoint on the internal xDrip+ webserver.** _
+The first data source selection is whether you are talking to nightscout or not.  If you are using XDrip or Spike make sure this toggle is disabled then select your app from the next line.  If you are using nightscout enable this toggle and then enter your site URL and Token in the following fields.
+_**Remember to enable the internal webserver in your xdrip+ configuration!** _
 
-**If you are using Nightscout** (Honestly the expected majority of users.) your Data URL should be https://{yournightscoutFQDN}/api/v1/entries/sgv.json
-
-**If you are using Spike (iOS)** your data URL should be http://127.0.0.1:1979/api/v1/sgv.json
+**If you are using Nightscout** (Honestly the expected majority of users.) your Data URL should be https://(your.nightscout.site)
 
 ***
 ## Things to note:
 1. If your CGM misses a poll, the last good reading is displayed as grey on the main face with time since update shown.  This will reset once fresh data is available.
 2. BG Display theme option has been removed after requests from many users to have the color match the dot colors on the graph for a more "glance ready" indicator. Simplified the settings page.  Trend arrow color is independent and varies based on rate of change.
-3. API keys for nightscout are not yet incorporated into this build.  xDrip local polling of data via 127.0.0.1 address does NOT require API key. This is on my list to add but in the meantime open API access to sgv.json is required.
+3. API keys for nightscout are not being leveraged, setup a fitbit token on  your site. 
